@@ -1,0 +1,30 @@
+# Keep credentials and local configuration out of the repository.
+.env
+.env.*
+*.pem
+
+# Generated deployment outputs and dependencies.
+stack_outputs.env
+*.log
+node_modules/
+.DS_Store
+
+# Private configuration
+.env
+.env.*
+!.env.example
+*.pem
+
+# Dependencies and generated files
+node_modules/
+*.log
+stack_outputs.env
+user-data-*.sh
+*-lt-data.json
+*-policy.json
+trust-policy.json
+
+# Local development backups
+script_backup/
+previous/
+*.before-*.js
