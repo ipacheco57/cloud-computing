@@ -83,3 +83,9 @@ Once I finished the experiments, I ran the provided deletion scripts for the Wea
 The experiment results aren't all perfectly clean: the first database-outage runs included some HTTP 502 responses while the Weather service was restarting, and I couldn't retrieve the AWS Advisor journal from the older instance. The final direct database-outage test succeeded, and the locally recorded Gemini error plus AWS fallback results are included as separate evidence. I want the report to reflect what I actually observed rather than make every test sound flawless.
 
 I used ChatGPT while troubleshooting the AWS commands, especially the missing SSH key, and for help organizing this report. I ran the commands in my own environment and checked the outputs used here. The assignment provided the Node.js application code and the Bash infrastructure scripts, which I used for this undergraduate lab.
+
+## Additional Lab 06 screenshots
+
+I also saved screenshots throughout the lab, from the first local API tests to the AWS deployment and failure experiments. These show the results at each stage and provide more detail alongside the terminal evidence.
+
+[View my original Lab 06 screenshots](assets/original-screenshots/)
