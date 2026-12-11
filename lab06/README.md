@@ -82,11 +82,7 @@ Once I finished the experiments, I ran the provided deletion scripts for the Wea
 
 The experiment results aren't all perfectly clean: the first database-outage runs included some HTTP 502 responses while the Weather service was restarting, and I couldn't retrieve the AWS Advisor journal from the older instance. The final direct database-outage test succeeded, and the locally recorded Gemini error plus AWS fallback results are included as separate evidence. I want the report to reflect what I actually observed rather than make every test sound flawless.
 
-<<<<<<< HEAD
-When I ran into errors that I couldn't figure out, I first tried looking up solutions on Google. If I was still stuck, I used ChatGPT to help troubleshoot and understand what was going wrong. I tested the suggested fixes myself and checked the results.
-=======
 I used ChatGPT to troubleshoot errors I couldn't solve through Google and tested the suggested fixes myself.
->>>>>>> 763bae6 (Finalize Lab 06 report)
 
 ## Additional Lab 06 screenshots
 
