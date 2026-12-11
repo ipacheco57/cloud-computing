@@ -1,0 +1,14 @@
+=== FINAL POST-DATABASE-RECOVERY TEST ===
+PASS  weather tier returns a forecast  status 200
+PASS  a repeat call is answered from the database (cache hit)  cache=hit
+PASS  history lists the saved lookups  status 200, count=7
+PASS  weather tier rejects a bad zip with 400  status 400
+PASS  weather tier returns 404 for an unknown zip  status 404
+PASS  advisor tier returns clothing advice  status 200, 1.2s
+      source=gemini model=gemini-3.5-flash-lite
+      advice: Dress warmly tonight since the temperature will be 32 degrees under mostly cloudy skies. Wear a heavy coat to stay comfortable against the 10 to 15 mph winds.
+PASS  advice came from Gemini (not the fallback)  fallback means the key, quota or model name needs a look
+PASS  advisor tier rejects a bad zip with 400  status 400
+PASS  advisor home page loads  status 200
+
+9 of 9 checks passed

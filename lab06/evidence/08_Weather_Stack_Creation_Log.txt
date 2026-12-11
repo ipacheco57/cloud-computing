@@ -1,0 +1,14 @@
+== 1. Checking the Gemini key and the database ==
+== 2. IAM roles and instance profiles ==
+Waiting 15s for IAM propagation...
+== 3. Default VPC and subnets in both AZs ==
+== 4. Security groups ==
+== 5. Target groups and the load balancer (the ALB comes first this time) ==
+Waiting for the ALB to become active...
+== 6. Launch templates (the advisor needs the ALB address to reach the weather tier) ==
+== 7. Auto Scaling Groups (these launch the instances) ==
+
+Done. ALB DNS name: itmo-444-544-weather-alb-1859638.us-east-2.elb.amazonaws.com
+Weather service: http://itmo-444-544-weather-alb-1859638.us-east-2.elb.amazonaws.com:8080/weather?zip=60616   (saved lookups: /history)
+Advisor page:    http://itmo-444-544-weather-alb-1859638.us-east-2.elb.amazonaws.com:8081/
+Give the target groups 2 to 3 minutes to report healthy (the first boot installs Node and your app).

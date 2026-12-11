@@ -1,0 +1,26 @@
+=== BLOCK DATABASE ===
+{
+    "Return": true,
+    "RevokedSecurityGroupRules": [
+        {
+            "SecurityGroupRuleId": "sgr-039f3c1ba40a255ed",
+            "GroupId": "sg-0795cad21e522fdd8",
+            "IsEgress": false,
+            "IpProtocol": "tcp",
+            "FromPort": 5432,
+            "ToPort": 5432,
+            "ReferencedGroupId": "sg-08ae90fa7796b031a"
+        }
+    ]
+}
+=== TEST DIRECTLY ON EC2 ===
+=== HISTORY WHILE BLOCKED ===
+{"error":"database_unavailable"}
+HTTP: 503
+=== WEATHER WHILE BLOCKED ===
+{"zip":"60616","city":"Chicago","state":"IL","latitude":"41.8426","longitude":"-87.6306","forecast":{"name":"Tonight","temperature":32,"temperatureUnit":"F","shortForecast":"Partly Cloudy","windSpeed":"10 to 15 mph","precipitationChance":0,"isDaytime":false},"cache":"unavailable"}
+HTTP: 200
+=== DATABASE ERROR JOURNAL ===
+Dec 11 05:09:00 ip-172-31-30-143.us-east-2.compute.internal node[13687]: {"ts":"2026-12-11T05:09:00.729Z","event":"db_error","stage":"history","message":"Connection terminated due to connection timeout"}
+=== RESTORING DATABASE ACCESS ===
+Database restoration attempted.

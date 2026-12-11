@@ -1,0 +1,26 @@
+=== STEP 9: AUTO SCALING FAILURE TEST ===
+Original instance: i-0bcc1b3d14a3f28f7
+{
+    "Activity": {
+        "ActivityId": "5fd6898c-6eb3-2035-586a-0f5de452c7b2",
+        "AutoScalingGroupName": "itmo-444-544-weather-asg",
+        "Description": "Terminating EC2 instance: i-0bcc1b3d14a3f28f7",
+        "Cause": "At 2026-12-11T03:18:07Z instance i-0bcc1b3d14a3f28f7 was taken out of service in response to a user request.",
+        "StartTime": "2026-12-11T03:18:07.816000+00:00",
+        "StatusCode": "InProgress",
+        "Progress": 0,
+        "Details": "{\"Availability Zone ID\":\"use2-az2\",\"Subnet ID\":\"subnet-0cc06522fcf11672c\",\"Availability Zone\":\"us-east-2b\"}"
+    }
+}
+=== RECOVERY MONITORING ===
+4s | Weather HTTP 503 | Advisor HTTP 502 | Instance i-0bcc1b3d14a3f28f7
+=== ADVISOR RESPONSE DURING OUTAGE ===
+{"error":"weather_service_unavailable"}
+16s | Weather HTTP 503 | Advisor HTTP 502 | Instance i-06a9f5189673183d2
+27s | Weather HTTP 502 | Advisor HTTP 502 | Instance i-06a9f5189673183d2
+39s | Weather HTTP 502 | Advisor HTTP 502 | Instance i-06a9f5189673183d2
+51s | Weather HTTP 502 | Advisor HTTP 502 | Instance i-06a9f5189673183d2
+63s | Weather HTTP 502 | Advisor HTTP 502 | Instance i-06a9f5189673183d2
+76s | Weather HTTP 200 | Advisor HTTP 200 | Instance i-06a9f5189673183d2
+RECOVERED after 76 seconds
+Replacement instance: i-06a9f5189673183d2

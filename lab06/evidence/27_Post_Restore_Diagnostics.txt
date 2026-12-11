@@ -1,0 +1,30 @@
+=== CURRENT WEATHER STATUS ===
+Weather HTTP: 200
+=== DATABASE HISTORY STATUS ===
+History HTTP: 200
+=== WEATHER TARGET HEALTH ===
+----------------------------------------------
+|            DescribeTargetHealth            |
++----------------------+---------+-----------+
+|       Instance       | Reason  |   State   |
++----------------------+---------+-----------+
+|  i-0ac8bfcfa9ea3a1c0 |  None   |  healthy  |
++----------------------+---------+-----------+
+=== RECENT WEATHER JOURNAL ===
+active
+Dec 11 04:51:06 ip-172-31-30-143.us-east-2.compute.internal node[11362]: {"ts":"2026-12-11T04:51:06.152Z","event":"weather_request","zip":"60616"}
+Dec 11 04:51:06 ip-172-31-30-143.us-east-2.compute.internal node[11362]: {"ts":"2026-12-11T04:51:06.498Z","event":"weather_success","zip":"60616","cache":"miss","ms":346}
+Dec 11 04:51:54 ip-172-31-30-143.us-east-2.compute.internal systemd[1]: Stopping weather.service - weather app...
+Dec 11 04:51:54 ip-172-31-30-143.us-east-2.compute.internal systemd[1]: weather.service: Deactivated successfully.
+Dec 11 04:51:54 ip-172-31-30-143.us-east-2.compute.internal systemd[1]: Stopped weather.service - weather app.
+Dec 11 04:51:54 ip-172-31-30-143.us-east-2.compute.internal systemd[1]: weather.service: Consumed 1.697s CPU time.
+Dec 11 04:51:54 ip-172-31-30-143.us-east-2.compute.internal systemd[1]: Started weather.service - weather app.
+Dec 11 04:51:54 ip-172-31-30-143.us-east-2.compute.internal node[13054]: (node:13054) Warning: NodeDeprecationWarning: The AWS SDK for JavaScript (v3) will
+Dec 11 04:51:54 ip-172-31-30-143.us-east-2.compute.internal node[13054]: no longer support Node.js v18.20.8 in January 2026.
+Dec 11 04:51:54 ip-172-31-30-143.us-east-2.compute.internal node[13054]: To continue receiving updates to AWS services, bug fixes, and security
+Dec 11 04:51:54 ip-172-31-30-143.us-east-2.compute.internal node[13054]: updates please upgrade to a supported Node.js LTS version.
+Dec 11 04:51:54 ip-172-31-30-143.us-east-2.compute.internal node[13054]: More information can be found at: https://a.co/c895JFp
+Dec 11 04:51:54 ip-172-31-30-143.us-east-2.compute.internal node[13054]: (Use `node --trace-warnings ...` to show where the warning was created)
+Dec 11 04:51:54 ip-172-31-30-143.us-east-2.compute.internal node[13054]: {"ts":"2026-12-11T04:51:54.883Z","event":"weather_started","port":"3000"}
+Dec 11 05:05:16 ip-172-31-30-143.us-east-2.compute.internal node[13054]: {"ts":"2026-12-11T05:05:16.010Z","event":"weather_request","zip":"60616"}
+Dec 11 05:05:16 ip-172-31-30-143.us-east-2.compute.internal node[13054]: {"ts":"2026-12-11T05:05:16.313Z","event":"weather_success","zip":"60616","cache":"miss","ms":303}

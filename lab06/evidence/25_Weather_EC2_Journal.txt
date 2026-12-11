@@ -1,0 +1,14 @@
+Dec 11 04:07:33 ip-172-31-30-143.us-east-2.compute.internal node[11362]: {"ts":"2026-12-11T04:07:33.419Z","event":"weather_request","zip":"60616"}
+Dec 11 04:07:33 ip-172-31-30-143.us-east-2.compute.internal node[11362]: {"ts":"2026-12-11T04:07:33.716Z","event":"weather_success","zip":"60616","cache":"miss","ms":297}
+Dec 11 04:07:33 ip-172-31-30-143.us-east-2.compute.internal node[11362]: {"ts":"2026-12-11T04:07:33.890Z","event":"weather_request","zip":"10001"}
+Dec 11 04:07:34 ip-172-31-30-143.us-east-2.compute.internal node[11362]: {"ts":"2026-12-11T04:07:34.077Z","event":"weather_success","zip":"10001","cache":"miss","ms":187}
+Dec 11 04:07:34 ip-172-31-30-143.us-east-2.compute.internal node[11362]: {"ts":"2026-12-11T04:07:34.165Z","event":"weather_request","zip":"90210"}
+Dec 11 04:07:34 ip-172-31-30-143.us-east-2.compute.internal node[11362]: {"ts":"2026-12-11T04:07:34.393Z","event":"weather_success","zip":"90210","cache":"miss","ms":228}
+Dec 11 04:07:34 ip-172-31-30-143.us-east-2.compute.internal node[11362]: {"ts":"2026-12-11T04:07:34.600Z","event":"weather_request","zip":"60616"}
+Dec 11 04:07:34 ip-172-31-30-143.us-east-2.compute.internal node[11362]: {"ts":"2026-12-11T04:07:34.602Z","event":"weather_success","zip":"60616","cache":"hit","ms":2}
+Dec 11 04:10:19 ip-172-31-30-143.us-east-2.compute.internal node[11362]: {"ts":"2026-12-11T04:10:19.303Z","event":"weather_request","zip":"94105"}
+Dec 11 04:10:19 ip-172-31-30-143.us-east-2.compute.internal node[11362]: {"ts":"2026-12-11T04:10:19.860Z","event":"weather_success","zip":"94105","cache":"miss","ms":557}
+Dec 11 04:10:20 ip-172-31-30-143.us-east-2.compute.internal node[11362]: {"ts":"2026-12-11T04:10:20.036Z","event":"weather_request","zip":"94105"}
+Dec 11 04:10:20 ip-172-31-30-143.us-east-2.compute.internal node[11362]: {"ts":"2026-12-11T04:10:20.038Z","event":"weather_success","zip":"94105","cache":"hit","ms":2}
+Dec 11 04:23:40 ip-172-31-30-143.us-east-2.compute.internal node[11362]: {"ts":"2026-12-11T04:23:40.071Z","event":"weather_request","zip":"60616"}
+Dec 11 04:23:40 ip-172-31-30-143.us-east-2.compute.internal node[11362]: {"ts":"2026-12-11T04:23:40.263Z","event":"weather_success","zip":"60616","cache":"miss","ms":192}

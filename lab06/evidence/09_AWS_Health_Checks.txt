@@ -1,0 +1,15 @@
+=== WEATHER TARGET HEALTH ===
+--------------------------------------------
+|           DescribeTargetHealth           |
++----------------------+-----------+-------+
+|  i-0bcc1b3d14a3f28f7 |  healthy  |  None |
++----------------------+-----------+-------+
+=== ADVISOR TARGET HEALTH ===
+--------------------------------------------
+|           DescribeTargetHealth           |
++----------------------+-----------+-------+
+|  i-00b66da8b8a9cc72d |  healthy  |  None |
++----------------------+-----------+-------+
+=== PUBLIC HTTP TESTS ===
+Weather: HTTP 200
+Advisor: HTTP 200

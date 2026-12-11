@@ -1,0 +1,20 @@
+{
+    "zip": "60618",
+    "city": "Chicago",
+    "state": "IL",
+    "latitude": "41.9464",
+    "longitude": "-87.7042",
+    "forecast": {
+        "name": "Tonight",
+        "temperature": 31,
+        "temperatureUnit": "F",
+        "shortForecast": "Mostly Cloudy",
+        "windSpeed": "5 to 15 mph",
+        "precipitationChance": 1,
+        "isDaytime": false
+    },
+    "cache": "miss",
+    "advice": "Wear a heavy coat, a warm hat, and gloves since temperatures will be 31 degrees under mostly cloudy skies with winds up to 15 mph.",
+    "source": "gemini",
+    "model": "gemini-3.5-flash-lite"
+}

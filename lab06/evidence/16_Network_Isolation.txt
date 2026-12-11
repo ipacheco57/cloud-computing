@@ -1,0 +1,6 @@
+=== STEP 6: NETWORK ISOLATION ===
+=== DIRECT EC2 PORT 3000 ===
+curl: (28) Connection timed out after 5002 milliseconds
+Direct: HTTP 000
+=== THROUGH APPLICATION LOAD BALANCER ===
+Through ALB: HTTP 200

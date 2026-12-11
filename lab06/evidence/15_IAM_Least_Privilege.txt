@@ -1,0 +1,9 @@
+=== STEP 5: IAM LEAST PRIVILEGE - VERIFIED ===
+Role: itmo-444-544-weather-role | Secret: /itmo-444-544/db-password
+allowed
+Role: itmo-444-544-weather-role | Secret: /itmo-444-544/gemini-api-key
+implicitDeny
+Role: itmo-444-544-advisor-role | Secret: /itmo-444-544/db-password
+implicitDeny
+Role: itmo-444-544-advisor-role | Secret: /itmo-444-544/gemini-api-key
+allowed

@@ -1,0 +1,16 @@
+=== RDS DATABASE CONFIGURATION ===
+{
+    "Status": "available",
+    "Engine": "postgres",
+    "InstanceClass": "db.t4g.micro",
+    "StorageGB": 20,
+    "Encrypted": true,
+    "PublicAccess": false,
+    "MultiAZ": false,
+    "BackupRetentionDays": 0,
+    "AvailabilityZone": "us-east-2a"
+}
+=== RDS SNAPSHOTS ===
+[]
+=== RDS AUTOMATED BACKUPS ===
+[]

@@ -1,0 +1,23 @@
+=== STEP 7: DATABASE FAILURE EXPERIMENT ===
+Database access temporarily blocked.
+=== OBSERVING DATABASE OUTAGE ===
+Weather HTTP 200 | History HTTP 503 | Instance i-06a9f5189673183d2
+Weather HTTP 502 | History HTTP 502 | Instance i-06a9f5189673183d2
+Weather HTTP 502 | History HTTP 502 | Instance i-06a9f5189673183d2
+Weather HTTP 502 | History HTTP 502 | Instance i-06a9f5189673183d2
+Weather HTTP 502 | History HTTP 502 | Instance i-06a9f5189673183d2
+Weather HTTP 502 | History HTTP 502 | Instance i-06a9f5189673183d2
+Weather HTTP 502 | History HTTP 502 | Instance i-06a9f5189673183d2
+Weather HTTP 200 | History HTTP 503 | Instance i-06a9f5189673183d2
+Weather HTTP 200 | History HTTP 503 | Instance i-06a9f5189673183d2
+Weather HTTP 200 | History HTTP 503 | Instance i-06a9f5189673183d2
+Weather HTTP 200 | History HTTP 503 | Instance i-06a9f5189673183d2
+Weather HTTP 200 | History HTTP 503 | Instance i-06a9f5189673183d2
+Weather HTTP 200 | History HTTP 503 | Instance i-06a9f5189673183d2
+Weather HTTP 200 | History HTTP 503 | Instance i-06a9f5189673183d2
+Weather HTTP 200 | History HTTP 503 | Instance i-06a9f5189673183d2
+Weather HTTP 200 | History HTTP 503 | Instance i-06a9f5189673183d2
+Weather HTTP 200 | History HTTP 503 | Instance i-06a9f5189673183d2
+Weather HTTP 200 | History HTTP 503 | Instance i-06a9f5189673183d2
+Outage behavior not fully verified; restoring database access.
+DATABASE NETWORK RULE RESTORED

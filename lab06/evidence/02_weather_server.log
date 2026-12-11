@@ -1,0 +1,6 @@
+{"ts":"2026-12-10T03:19:29.125Z","event":"weather_started","port":"3001"}
+{"ts":"2026-12-10T03:19:30.828Z","event":"weather_request","zip":"60616"}
+{"ts":"2026-12-10T03:19:31.572Z","event":"weather_success","zip":"60616","cache":"disabled","ms":744}
+{"ts":"2026-12-10T03:19:31.620Z","event":"weather_rejected","reason":"invalid_zip"}
+{"ts":"2026-12-10T03:19:31.642Z","event":"weather_request","zip":"00000"}
+{"ts":"2026-12-10T03:19:31.674Z","event":"weather_rejected","reason":"zip_not_found","zip":"00000"}

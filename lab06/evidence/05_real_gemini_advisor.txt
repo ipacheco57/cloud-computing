@@ -1,0 +1,20 @@
+{
+    "zip": "60616",
+    "city": "Chicago",
+    "state": "IL",
+    "latitude": "41.8426",
+    "longitude": "-87.6306",
+    "forecast": {
+        "name": "Tonight",
+        "temperature": 32,
+        "temperatureUnit": "F",
+        "shortForecast": "Mostly Cloudy",
+        "windSpeed": "10 to 15 mph",
+        "precipitationChance": 4,
+        "isDaytime": false
+    },
+    "cache": "disabled",
+    "advice": "Dress warmly in a heavy coat, scarf, and gloves since the temperature is 32 degrees. You will also want a wind-blocking layer because of the 10 to 15 mph winds under mostly cloudy skies.",
+    "source": "gemini",
+    "model": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,11 @@
+== Deleting the database (no final snapshot, no kept backups) ==
+Waiting for the database to be deleted (a few minutes)...
+== Deleting the DB subnet group ==
+== Deleting the database security group ==
+{
+    "Return": true,
+    "GroupId": "sg-0795cad21e522fdd8"
+}
+Database security group deleted.
+== Deleting the database password parameter ==
+Database removed. Run the checks in the last experiment step to confirm no snapshots or backups remain.

@@ -1,0 +1,26 @@
+=== RDS INSTANCES ===
+[]
+=== RDS SNAPSHOTS ===
+[]
+=== AUTOMATED BACKUPS ===
+[]
+=== RDS SUBNET GROUPS ===
+[]
+=== LOAD BALANCERS ===
+[]
+=== TARGET GROUPS ===
+[]
+=== AUTO SCALING GROUPS ===
+[]
+=== LAUNCH TEMPLATES ===
+[]
+=== LAB IAM ROLES ===
+[]
+=== SSM PARAMETERS ===
+[
+    "/itmo-444/gemini-api-key"
+]
+=== TEMPORARY RECOVERY KEY ===
+[
+    "itmo-444-544-lab06-recovery"
+]

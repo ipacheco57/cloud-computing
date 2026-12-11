@@ -1,0 +1,2 @@
+=== RDS PRIVATE DATABASE ACCESS TEST ===
+PASS: Database port 5432 is not directly reachable

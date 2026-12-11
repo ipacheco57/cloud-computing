@@ -1,0 +1,13 @@
+=== STEP 8: GEMINI FAILURE EXPERIMENT ===
+Invalid test key installed. Waiting for key cache expiry.
+=== FALLBACK REQUEST 1 ===
+Source: fallback
+Advice: Wear a heavy coat, a hat and gloves.
+=== FALLBACK REQUEST 2 ===
+Source: fallback
+Advice: Wear a heavy coat, a hat and gloves.
+=== FALLBACK REQUEST 3 ===
+Source: fallback
+Advice: Wear a heavy coat, a hat and gloves.
+ORIGINAL GEMINI KEY RESTORED
+=== GEMINI KEY RESTORATION COMPLETE ===

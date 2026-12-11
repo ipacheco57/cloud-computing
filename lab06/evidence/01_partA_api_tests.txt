@@ -1,0 +1,71 @@
+=== LAB 06 FOLDER STRUCTURE ===
+lab06:
+advisor-app
+create_database.sh
+create_weather_stack.sh
+delete_database.sh
+delete_weather_stack.sh
+evidence
+previous
+testing
+weather-app
+
+lab06/advisor-app:
+app.js
+package.json
+
+lab06/evidence:
+
+lab06/previous:
+
+lab06/testing:
+__pycache__
+app_smoke_test.py
+
+lab06/testing/__pycache__:
+app_smoke_test.cpython-310.pyc
+
+lab06/weather-app:
+app.js
+package.json
+
+=== ZIP CODE LOOKUP ===
+{
+    "country": "United States",
+    "country abbreviation": "US",
+    "post code": "60616",
+    "places": [
+        {
+            "place name": "Chicago",
+            "longitude": "-87.6306",
+            "latitude": "41.8426",
+            "state": "Illinois",
+            "state abbreviation": "IL"
+        }
+    ]
+}
+
+=== INVALID ZIP TEST ===
+HTTP 404
+
+=== NATIONAL WEATHER SERVICE ===
+Forecast URL: https://api.weather.gov/gridpoints/LOT/76,71/forecast
+{
+  "number": 1,
+  "name": "Tonight",
+  "startTime": "2026-12-09T20:00:00-06:00",
+  "endTime": "2026-12-10T06:00:00-06:00",
+  "isDaytime": false,
+  "temperature": 34,
+  "temperatureUnit": "F",
+  "temperatureTrend": null,
+  "probabilityOfPrecipitation": {
+    "unitCode": "wmoUnit:percent",
+    "value": 5
+  },
+  "windSpeed": "5 to 10 mph",
+  "windDirection": "SW",
+  "icon": "https://api.weather.gov/icons/land/night/sct?size=medium",
+  "shortForecast": "Partly Cloudy",
+  "detailedForecast": "Partly cloudy, with a low around 34. Southwest wind 5 to 10 mph."
+}

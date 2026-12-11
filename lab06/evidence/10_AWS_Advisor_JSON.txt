@@ -1,0 +1,21 @@
+=== AWS ADVISOR JSON RESPONSE ===
+{
+    "zip": "60616",
+    "city": "Chicago",
+    "state": "IL",
+    "latitude": "41.8426",
+    "longitude": "-87.6306",
+    "forecast": {
+        "name": "Tonight",
+        "temperature": 32,
+        "temperatureUnit": "F",
+        "shortForecast": "Mostly Cloudy",
+        "windSpeed": "10 to 15 mph",
+        "precipitationChance": 2,
+        "isDaytime": false
+    },
+    "cache": "miss",
+    "advice": "Wear a heavy winter coat, a hat, and gloves tonight since the temperature is 32 degrees with winds up to 15 mph. You will also want to bundle up because conditions are mostly cloudy.",
+    "source": "gemini",
+    "model": "gemini-3.5-flash-lite"
+}

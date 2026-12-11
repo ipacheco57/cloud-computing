@@ -1,0 +1,12 @@
+== Deleting Auto Scaling Groups (this also terminates their instances) ==
+itmo-444-544-advisor-asg deleted.
+== Deleting the load balancer and target groups ==
+== Restoring the app security group and deleting the ALB security group ==
+{
+    "Return": true,
+    "GroupId": "sg-016280bb166d1625b"
+}
+ALB security group deleted.
+== Deleting launch templates ==
+== Removing IAM instance profiles and roles ==
+Weather stack removed. Your Gemini API key parameter was left in place (the last step of the experiments shows how to delete it).

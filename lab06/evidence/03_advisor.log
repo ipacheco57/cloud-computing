@@ -1,0 +1,4 @@
+{"ts":"2026-12-10T03:25:02.036Z","event":"advisor_started","port":"3002","model":"gemini-3.1-flash-lite"}
+{"ts":"2026-12-10T03:25:04.732Z","event":"advice_request","zip":"60616"}
+{"ts":"2026-12-10T03:25:05.452Z","event":"gemini_error","zip":"60616","status":400,"reason":"gemini_http_error"}
+{"ts":"2026-12-10T03:25:05.453Z","event":"advice_success","zip":"60616","source":"fallback","ms":721}
